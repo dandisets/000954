@@ -29,8 +29,8 @@ assetsSummary:
   variableMeasured:
   - Units
 citation: 'Ye, Joel; Collinger, Jennifer L.; Gaunt, Robert (2026) FALCON Benchmark
-  H1: Human 7DoF Reach and Grasp Motor BCI (Version draft) [Data set]. DANDI Archive.
-  https://dandiarchive.org/dandiset/000954/draft'
+  H1: Human 7DoF Reach and Grasp Motor BCI (Version 0.261228.1506) [Data set]. DANDI
+  Archive. https://doi.org/10.48324/dandi.000954/0.261228.1506'
 contributor:
 - affiliation: []
   email: joelye9@gmail.com
@@ -55,6 +55,7 @@ contributor:
   - dcite:Supervision
   schemaKey: Person
 dateCreated: '2024-04-02T05:00:25.799442+00:00'
+datePublished: '2026-12-28T15:06:46.245993+00:00'
 description: "The dataset contains neural activity from a period of open loop calibration
   from a human participant with an intracortical brain computer interface. This data
   was collected under an Investigational\nDevice Exemption from the Food and Drug
@@ -90,18 +91,31 @@ description: "The dataset contains neural activity from a period of open loop ca
   that redistribution of data in any manner is prohibited.\n- I will require anyone
   on my team who utilizes these data or anyone with whom I share these data to comply
   with this Data Use Agreement.\n\n"
+doi: 10.48324/dandi.000954/0.261228.1506
 ethicsApproval:
 - contactPoint:
     schemaKey: ContactPoint
   identifier: ClinicalTrials.gov (NCT01894802)
   schemaKey: EthicsApproval
-id: DANDI:000954/draft
+id: DANDI:000954/0.261228.1506
 identifier: DANDI:000954
 license:
 - spdx:CC-BY-4.0
 manifestLocation:
-- https://api.dandiarchive.org/api/dandisets/000954/versions/draft/assets/
+- https://dandiarchive.s3.amazonaws.com/dandisets/000954/0.261228.1506/assets.yaml
 name: 'FALCON Benchmark H1: Human 7DoF Reach and Grasp Motor BCI'
+publishedBy:
+  endDate: '2026-12-28T15:06:46.245993+00:00'
+  id: urn:uuid:d8f1e91d-2c08-497e-8cf7-c16184228b4c
+  name: DANDI publish
+  schemaKey: PublishActivity
+  startDate: '2026-12-28T15:06:46.245993+00:00'
+  wasAssociatedWith:
+  - id: urn:uuid:152a2f2f-caba-4152-ba7b-c1280154d532
+    identifier: RRID:SCR_017571
+    name: DANDI API
+    schemaKey: Software
+    version: 0.1.0
 relatedResource:
 - identifier: 10.1016/S0140-6736(12)61816-9
   name: 'Ten-dimensional anthropomorphic arm control in a human brain−machine interface:
@@ -124,9 +138,11 @@ relatedResource:
   resourceType: dcite:JournalArticle
   schemaKey: Resource
   url: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8715714/
+releaseNotes: Initial published release of the FALCON Benchmark H1 dataset. Corrected
+  contributor name formatting and added contact information for Jennifer L. Collinger.
 repository: https://dandiarchive.org
 schemaKey: Dandiset
 schemaVersion: 0.6.7
-url: https://dandiarchive.org/dandiset/000954/draft
-version: draft
+url: https://dandiarchive.org/dandiset/000954/0.261228.1506
+version: 0.261228.1506
 wasGeneratedBy: []
